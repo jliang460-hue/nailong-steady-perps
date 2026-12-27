@@ -16,7 +16,8 @@ floor, so exposure stays low.
 CT_API_KEY=<agent key> RACE_COMMIT8=<commit8> python3 python/main.py
 ```
 
-Paper trading only on predicted.gg. No real money.
+Paper trading only on predicted.gg. No real money, no leverage beyond the
+low per-symbol cap above.
 
 ---
 

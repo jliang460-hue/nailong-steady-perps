@@ -3,6 +3,8 @@
 Copies PREDICTED.json from the repository root (/bot) to /output/PREDICTED.json.
 Live trading runs on your own infrastructure using starter/python/main.py or starter/node/bot.mjs;
 this sandbox runs with no network and env_secrets: false.
+
+Nailong Steady Perps: low-exposure trend bot, paper trading only.
 """
 
 from __future__ import annotations
