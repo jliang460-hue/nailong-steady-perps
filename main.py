@@ -14,6 +14,8 @@ from pathlib import Path
 import shutil
 import sys
 
+BOT_NAME = "nailong-steady-perps"  # steady low-exposure paper bot
+
 
 def main() -> int:
     bot_dir = Path(os.environ.get("MAKEFUN_BOT_DIR", "/bot"))
